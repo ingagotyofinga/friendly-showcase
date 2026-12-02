@@ -8,7 +8,7 @@ Created by [Inga Girshfeld](https://github.com/ingagotyofinga).
 
 ## My role
 
-I am Friendly’s creator and developer. I set the product direction, worked through architecture and safety tradeoffs, implemented and iterated on the application, and validated key flows with automated tests and hands-on iPhone review. AI coding tools assisted parts of implementation and review; I do not present the code as exclusively hand-written.
+I am Friendly’s creator and developer. I set the product direction, worked through architecture and safety tradeoffs, implemented and iterated on the application, and validated key flows with automated tests and hands-on iPhone review. AI coding tools assisted parts of implementation and review.
 
 ## Technology
 
